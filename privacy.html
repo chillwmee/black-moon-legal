@@ -60,16 +60,23 @@ advertising, messaging, payment or insights features.</p>
 planned publication time, and the post ID and status returned by Meta. The Tool can prepare drafts on the Operator's
 computer from the titles, categories, posters and short clips of movies already public on the Operator's own channel, a
 description delivered with the movie's files or a short text the Operator writes, and fixed sentences. The Operator can note the
-address of a web page used to check a movie; the Tool stores that address but does not contact the page. It uses no AI service for this, and nothing is sent to Meta until the Operator
-approves it.</li>
-<li><strong>Posters:</strong> the Tool keeps a copy of movie poster images on the Operator's computer. Only the poster shown with
-a post the Operator has approved is uploaded, and only to Meta for the Black Moon Page. The Tool stores the picture ID that Meta
+address of a web page used to check a movie; the Tool stores that address but does not contact the page. It uses no AI service for this. By
+default nothing is sent to Meta until the Operator approves it.</li>
+<li><strong>Automatic posting, if the Operator turns it on:</strong> the Operator can give one standing permission for the Tool to plan
+and schedule posts without approving each one. The permission covers only the Black Moon Page and the settings shown when it is turned
+on: channel link, types of post, number of posts per week and time, sentences and hashtags, and only movies already public on the
+Operator's own channel. The poster or clip of such a post is uploaded up to 7 days before its time. If a setting changes, automatic
+posts stop until the Operator confirms the new settings. The Operator can pause or turn it off at any time; posts that Meta has already
+scheduled stay scheduled until the Operator cancels them. The confirmed settings and the times they were turned on and off are kept on
+the Operator's computer.</li>
+<li><strong>Posters:</strong> the Tool keeps a copy of movie poster images on the Operator's computer. Only the poster of
+a post the Operator has approved, or that automatic posting covers, is uploaded, and only to Meta for the Black Moon Page. The Tool stores the picture ID that Meta
 returns.</li>
 <li><strong>Short clips:</strong> the Tool can cut one short clip (about 25 seconds) from a movie file on the Operator's computer and
-keep it there after the movie file is deleted. Until the clip is made, the Tool keeps the movie file itself available on that computer.
-Making a clip uploads nothing. Only the clip shown with a Reel the Operator has approved is uploaded, and only to Meta for the Black Moon
+keep it there after the movie file is deleted. The clip is made while the movie is prepared; the Tool does not keep a movie file for
+the sake of a clip. Making a clip uploads nothing. Only the clip of a Reel the Operator has approved, or that automatic posting covers, is uploaded, and only to Meta for the Black Moon
 Page. The Tool stores the video ID that Meta returns.</li>
-<li><strong>Approval and activity records:</strong> which posts the Operator approved and when, the status of each post,
+<li><strong>Approval and activity records:</strong> which posts the Operator approved, or automatic posting covered, and when, the status of each post,
 and a technical activity log. Access tokens are removed from the log.</li>
 <li><strong>Access tokens:</strong> the credentials that Meta issues after the Operator signs in.</li>
 <li><strong>Page details:</strong> the Black Moon Page's ID and name.</li>
@@ -93,9 +100,9 @@ These pages set no cookies and load no third-party resources.</li>
 <li>Post drafts, approvals, schedules, post IDs and status are kept in a local database on the Operator's own computer.
 They stay there until the Operator deletes that batch of posts in the Tool. The Tool does not allow this while a post in
 the batch is still approved, scheduled or unconfirmed, so that scheduled posts are not left without a record. After a batch
-is deleted, only the dates of the prepared period, the draft settings, the movie texts, page addresses, and the saved posters and clips remain, so that the same
+is deleted, only the dates of the prepared period, the draft settings, the record of automatic posting settings, the movie texts, page addresses, and the saved posters and clips remain, so that the same
 batch is not prepared again. A saved poster or clip is removed once its movie has been removed from the Tool and no post record uses it;
-the Operator can also remove a clip earlier. Clips have a storage limit that the Operator sets; when it is reached, no new clips are saved.</li>
+the Operator can also remove a clip earlier. Before an update changes the database, the Tool keeps a copy of it on the same computer. Clips have a storage limit that the Operator sets; when it is reached, no new clips are saved.</li>
 <li>If an upload of a Reel is interrupted, or the Operator cancels the post at that moment, Meta may hold an unfinished upload that is not
 visible on the Page. The Tool cannot always remove it; Meta handles it under its own terms.</li>
 <li>The activity log is kept on the same computer. It is limited in size, and older entries are overwritten as new ones
