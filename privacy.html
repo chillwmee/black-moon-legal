@@ -23,7 +23,7 @@
 <nav aria-label="Site"><a href="./">Home</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="data-deletion.html">Data Deletion</a></nav>
 <main>
 <h1>Privacy Policy — Black Moon Page Tool</h1>
-<p class="meta">Last updated: 21 December 2026</p>
+<p class="meta">Last updated: 22 December 2026</p>
 
 <h2>1. Who we are</h2>
 <p>Black Moon Page Tool (the "Tool") is a Meta app operated by the administrator of the
@@ -58,6 +58,8 @@ advertising, messaging, payment or insights features.</p>
 <ul>
 <li><strong>Post content and schedule:</strong> the text and links the Operator writes for the Black Moon Page, the
 planned publication time, and the post ID and status returned by Meta.</li>
+<li><strong>Approval and activity records:</strong> which posts the Operator approved and when, the status of each post,
+and a technical activity log. Access tokens are removed from the log.</li>
 <li><strong>Access tokens:</strong> the credentials that Meta issues after the Operator signs in.</li>
 <li><strong>Page details:</strong> the Black Moon Page's ID and name.</li>
 </ul>
@@ -77,13 +79,17 @@ These pages set no cookies and load no third-party resources.</li>
 
 <h2>6. Where data is kept and for how long</h2>
 <ul>
-<li>Post drafts, schedules and post IDs are kept on the Operator's own computer while they are needed to manage
-those posts. When a post is deleted from the Page, the Tool's record of it is no longer needed.</li>
-<li>Access tokens are credentials issued by Meta. Depending on their type and configuration, they may expire or remain
-valid until revoked or invalidated. During current verification, tokens are used in Meta's Graph API Explorer and are not
-retained by the Tool between sessions. Any future persistent token storage will use the Operator's operating-system
-credential store and will require the data-practices description to be updated before that change is enabled. Tokens
-must not be included in plain files, logs or online services.</li>
+<li>Post drafts, approvals, schedules, post IDs and status are kept in a local database on the Operator's own computer.
+They stay there until the Operator deletes that batch of posts in the Tool. The Tool does not allow this while a post in
+the batch is still approved, scheduled or unconfirmed, so that scheduled posts are not left without a record.</li>
+<li>The activity log is kept on the same computer. It is limited in size, and older entries are overwritten as new ones
+are written.</li>
+<li>To stay connected, the Tool keeps one access token for the Black Moon Page in the credential store of the Operator's
+operating system (macOS Keychain) and sends it only to Meta. If the Operator connects with a user access token, that token
+is used only to obtain the Page token and is not kept. Tokens are not written to the database, the activity log or batch
+files.</li>
+<li>The Page token stays in the credential store until the Operator disconnects the Page in the Tool or replaces it.
+Depending on its type and configuration, a token may expire or remain valid until it is revoked or invalidated.</li>
 <li>Published posts stay on Facebook until the Operator deletes them.</li>
 </ul>
 
