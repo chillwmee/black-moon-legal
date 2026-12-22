@@ -58,8 +58,12 @@ advertising, messaging, payment or insights features.</p>
 <ul>
 <li><strong>Post content and schedule:</strong> the text and links the Operator writes for the Black Moon Page, the
 planned publication time, and the post ID and status returned by Meta. The Tool can prepare drafts on the Operator's
-computer from the titles and categories of movies already public on the Operator's own channel, using fixed sentences. It uses
-no AI service for this, and nothing is sent to Meta until the Operator approves it.</li>
+computer from the titles, categories and posters of movies already public on the Operator's own channel, an optional short
+text the Operator writes, and fixed sentences. It uses no AI service for this, and nothing is sent to Meta until the Operator
+approves it.</li>
+<li><strong>Posters:</strong> the Tool keeps a copy of movie poster images on the Operator's computer. Only the poster shown with
+a post the Operator has approved is uploaded, and only to Meta for the Black Moon Page. The Tool stores the picture ID that Meta
+returns.</li>
 <li><strong>Approval and activity records:</strong> which posts the Operator approved and when, the status of each post,
 and a technical activity log. Access tokens are removed from the log.</li>
 <li><strong>Access tokens:</strong> the credentials that Meta issues after the Operator signs in.</li>
@@ -84,7 +88,8 @@ These pages set no cookies and load no third-party resources.</li>
 <li>Post drafts, approvals, schedules, post IDs and status are kept in a local database on the Operator's own computer.
 They stay there until the Operator deletes that batch of posts in the Tool. The Tool does not allow this while a post in
 the batch is still approved, scheduled or unconfirmed, so that scheduled posts are not left without a record. After a batch
-is deleted, only the dates of the prepared period and the draft settings remain, so that the same batch is not prepared again.</li>
+is deleted, only the dates of the prepared period, the draft settings, the optional movie texts and the saved posters remain, so that the same
+batch is not prepared again. A saved poster is removed once its movie has been removed from the Tool and no post record uses it.</li>
 <li>The activity log is kept on the same computer. It is limited in size, and older entries are overwritten as new ones
 are written.</li>
 <li>To stay connected, the Tool keeps one access token for the Black Moon Page in the credential store of the Operator's
